@@ -1,0 +1,41 @@
+hospital_name,department,avg_los_days,vs_system_avg
+Summit Regional Hospital,Oncology,7.29,0.98
+Summit Regional Hospital,Pulmonology,6.53,0.92
+Summit Regional Hospital,General Medicine,5.07,0.77
+Summit Regional Hospital,Neurology,5.91,0.77
+Summit Regional Hospital,Cardiology,5.4,0.63
+Summit Regional Hospital,General Surgery,5.59,0.59
+Summit Regional Hospital,Orthopedics,4.14,0.47
+Summit Regional Hospital,Obstetrics,2.49,0.35
+Harbor University Hospital,Orthopedics,3.76,0.09
+Harbor University Hospital,General Surgery,5.06,0.07
+Harbor University Hospital,Obstetrics,2.19,0.05
+Harbor University Hospital,General Medicine,4.34,0.04
+Eastgate General Hospital,Pulmonology,5.64,0.03
+Harbor University Hospital,Cardiology,4.76,-0.01
+Riverside Medical Center,Neurology,5.1,-0.03
+Eastgate General Hospital,Oncology,6.28,-0.03
+Lakeview Community Hospital,Obstetrics,2.09,-0.04
+Eastgate General Hospital,Cardiology,4.7,-0.07
+Harbor University Hospital,Oncology,6.24,-0.07
+Eastgate General Hospital,Orthopedics,3.6,-0.07
+Harbor University Hospital,Pulmonology,5.52,-0.08
+Eastgate General Hospital,General Medicine,4.2,-0.1
+Riverside Medical Center,Orthopedics,3.57,-0.1
+Riverside Medical Center,Cardiology,4.63,-0.14
+Eastgate General Hospital,Obstetrics,2.0,-0.14
+Harbor University Hospital,Neurology,4.97,-0.16
+Eastgate General Hospital,General Surgery,4.82,-0.17
+Eastgate General Hospital,Neurology,4.9,-0.23
+Riverside Medical Center,Obstetrics,1.91,-0.23
+Lakeview Community Hospital,General Surgery,4.76,-0.24
+Riverside Medical Center,Pulmonology,5.36,-0.24
+Riverside Medical Center,General Surgery,4.74,-0.25
+Riverside Medical Center,Oncology,6.03,-0.28
+Riverside Medical Center,General Medicine,3.99,-0.31
+Lakeview Community Hospital,Neurology,4.79,-0.34
+Lakeview Community Hospital,Orthopedics,3.28,-0.39
+Lakeview Community Hospital,Cardiology,4.37,-0.4
+Lakeview Community Hospital,General Medicine,3.89,-0.41
+Lakeview Community Hospital,Oncology,5.71,-0.6
+Lakeview Community Hospital,Pulmonology,4.98,-0.63

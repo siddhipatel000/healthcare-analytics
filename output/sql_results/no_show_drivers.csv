@@ -1,0 +1,5 @@
+lead_time,appts_with_sms,no_show_pct_with_sms,no_show_pct_without_sms
+1) 0-3 days,8276,13.8,21.3
+2) 4-14 days,27578,14.8,23.4
+3) 15-30 days,18203,18.4,27.6
+4) 31+ days,7277,25.4,35.3
