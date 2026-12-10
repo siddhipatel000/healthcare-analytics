@@ -1,0 +1,11 @@
+group,value,n,actual_rate_pct,predicted_rate_pct,AUC
+sex,F,12101,20.271,19.797,0.711
+sex,M,10670,20.066,19.736,0.697
+insurance,Medicaid,3966,26.828,26.443,0.692
+insurance,Medicare,7705,14.899,14.56,0.692
+insurance,Private,9782,20.119,19.756,0.686
+insurance,Uninsured,1318,31.411,30.216,0.682
+age_band,18-44,7886,25.476,25.143,0.687
+age_band,45-64,6130,20.587,20.229,0.696
+age_band,65-79,6390,15.884,15.143,0.689
+age_band,80+,2365,13.023,13.146,0.696

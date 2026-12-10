@@ -1,0 +1,3 @@
+model,AUC,Avg precision,Brier,Base rate %,Top-10% precision %,Top-10% capture %
+Logistic regression,0.783,0.531,0.102,15.651,58.249,37.204
+Gradient boosting,0.779,0.526,0.102,15.651,56.566,36.129

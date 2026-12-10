@@ -1,0 +1,6 @@
+hospital_name,admissions,avg_los,expected_los,avg_cost,los_index,excess_bed_days,excess_cost_estimate
+Summit Regional Hospital,2715,5.37,4.69,21523.56,1.15,1866.0,4877782.6
+Harbor University Hospital,3305,4.71,4.68,21341.51,1.0,76.56,200120.69
+Eastgate General Hospital,2877,4.63,4.78,19588.79,0.97,-442.24,0.0
+Riverside Medical Center,3587,4.47,4.69,20639.04,0.95,-773.33,0.0
+Lakeview Community Hospital,1892,4.23,4.6,18396.63,0.92,-698.76,0.0

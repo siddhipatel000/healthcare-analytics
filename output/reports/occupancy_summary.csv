@@ -1,0 +1,6 @@
+hospital_name,avg_occupancy_pct,peak_occupancy_pct,days_over_target,days_over_100pct
+Summit Regional Hospital,87.0,152.2,193,110
+Eastgate General Hospital,86.7,142.9,179,103
+Harbor University Hospital,73.3,136.2,94,17
+Riverside Medical Center,70.7,119.4,92,28
+Lakeview Community Hospital,68.9,143.8,81,30

@@ -1,0 +1,12 @@
+,value
+test_period_months,6.0
+patients_contacted,1188.0
+readmissions_among_contacted,522.0
+share_of_all_readmissions_pct,56.1
+readmissions_prevented,130.0
+program_cost,415800.0
+avg_readmission_cost,21311.0
+avoided_cost,2781079.0
+net_saving,2365279.0
+net_saving_per_year,4715048.0
+random_targeting_saving,574826.0

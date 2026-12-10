@@ -1,0 +1,6 @@
+hospital_name,readmission_rate_pct,los_index,patient_satisfaction,er_wait_minutes,er_left_without_seen_pct,days_over_85pct_beds,quality_score,focus_areas
+Summit Regional Hospital,15.1,1.15,3.7,29.2,0.7,193,38.0,"long stays, low satisfaction, long ER waits, ER walk-outs, bed crowding"
+Eastgate General Hospital,19.8,0.97,3.82,25.4,0.5,179,49.0,"high readmissions, bed crowding"
+Harbor University Hospital,12.6,1.0,4.02,26.6,0.7,94,51.0,ER walk-outs
+Riverside Medical Center,14.0,0.95,4.08,26.8,0.6,92,54.0,none
+Lakeview Community Hospital,11.6,0.92,4.16,24.8,0.6,81,58.0,none

@@ -1,0 +1,11 @@
+series,hospital,model_WAPE_pct,seasonal_naive_WAPE_pct
+ER arrivals,Eastgate General Hospital,7.87,10.32
+ER arrivals,Harbor University Hospital,7.29,11.29
+ER arrivals,Lakeview Community Hospital,12.08,14.76
+ER arrivals,Riverside Medical Center,7.36,9.95
+ER arrivals,Summit Regional Hospital,8.37,11.96
+Bed census,Eastgate General Hospital,11.21,13.32
+Bed census,Harbor University Hospital,9.94,15.6
+Bed census,Lakeview Community Hospital,16.68,22.6
+Bed census,Riverside Medical Center,14.27,20.08
+Bed census,Summit Regional Hospital,13.5,17.15

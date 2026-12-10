@@ -1,0 +1,6 @@
+hospital_name,discharges,observed,expected,observed_to_expected
+Eastgate General Hospital,1211,279,236.84,1.18
+Summit Regional Hospital,1152,187,184.08,1.02
+Riverside Medical Center,1460,196,218.71,0.9
+Harbor University Hospital,1374,191,212.72,0.9
+Lakeview Community Hospital,745,77,97.67,0.79

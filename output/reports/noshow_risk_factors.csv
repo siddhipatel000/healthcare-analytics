@@ -1,0 +1,22 @@
+feature,coefficient,odds_ratio
+prior_no_shows_12m,0.509,1.663
+weekday_Monday,0.279,1.321
+lead_time_days,0.257,1.293
+insurance_Uninsured,0.198,1.22
+distance_km,0.131,1.14
+weekday_Thursday,0.022,1.022
+weekday_Tuesday,0.019,1.019
+weekday_Wednesday,0.015,1.015
+sex_M,-0.014,0.986
+appointment_hour,-0.065,0.937
+age,-0.258,0.773
+sms_reminder,-0.277,0.758
+insurance_Private,-0.372,0.69
+specialty_Cardiology,-0.389,0.678
+insurance_Medicare,-0.398,0.672
+specialty_Dermatology,-0.42,0.657
+specialty_Pulmonology,-0.44,0.644
+specialty_Endocrinology,-0.444,0.642
+specialty_Orthopedics,-0.458,0.633
+specialty_Primary Care,-0.46,0.631
+specialty_Physical Therapy,-0.734,0.48

@@ -1,0 +1,27 @@
+feature,coefficient,odds_ratio
+admission_type_Emergency,0.642,1.9
+age,0.385,1.47
+admission_type_Urgent,0.359,1.432
+prior_admissions_12m,0.291,1.338
+chf,0.233,1.262
+discharge_disposition_Skilled Nursing Facility,0.22,1.246
+copd,0.168,1.183
+chronic_conditions,0.162,1.176
+ckd,0.118,1.125
+department_General Surgery,0.088,1.092
+los_days,0.074,1.077
+weekend_discharge,0.072,1.075
+diabetes,0.052,1.054
+department_Orthopedics,0.05,1.052
+department_Neurology,0.026,1.026
+distance_km,0.013,1.013
+department_General Medicine,-0.012,0.988
+department_Pulmonology,-0.037,0.963
+sex_M,-0.045,0.956
+department_Oncology,-0.046,0.955
+hypertension,-0.069,0.933
+discharge_disposition_Rehab,-0.122,0.885
+insurance_Uninsured,-0.151,0.86
+discharge_disposition_Home Health,-0.178,0.837
+insurance_Private,-0.287,0.75
+insurance_Medicare,-0.373,0.689
